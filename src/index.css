@@ -1,0 +1,7 @@
+@import 'tailwindcss';
+
+body{
+    font-family: 'Courier New', Courier, monospace;
+    height: 100vh;
+    background: linear-gradient(rgb(137, 75, 156), rgba(115, 8, 119, 0.171));
+}
